@@ -1,0 +1,47 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+!.env.sample
+.secrets/
+secrets/
+credentials/
+*credentials*.json
+service-account*.json
+token*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Configurações locais e dados de usuário
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.code-workspace
+.vscode/settings.json
+.idea/
+.history/
+
+# Ambientes e artefatos de desenvolvimento
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+.next/
+dist/
+build/
+
+# Logs locais
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

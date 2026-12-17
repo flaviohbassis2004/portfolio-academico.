@@ -137,3 +137,28 @@ Vorgesehene Verzeichnisse werden erst angelegt, wenn entsprechende Arbeiten vorl
 ---
 
 *Portfólio em construção. / Work in progress. / Portfolio im Aufbau.*
+
+
+### Privacidade e direitos autorais
+
+- [Direitos autorais e permissões](COPYRIGHT.md): informa a política de titularidade e de reutilização. Nenhuma licença aberta é concedida por este repositório.
+- [Política de segurança](SECURITY.md): orienta a comunicação privada de possíveis vulnerabilidades.
+- [`.gitignore`](.gitignore): exclui arquivos locais que podem conter credenciais, chaves e configurações pessoais.
+
+O repositório permanece público para funcionar como portfólio. Por isso, seu conteúdo pode ser visualizado e bifurcado (*fork*) por outros usuários dentro do GitHub, conforme os Termos de Serviço da plataforma. A política de direitos autorais não elimina essa permissão concedida ao GitHub nem torna o conteúdo privado.
+
+### Privacy and copyright
+
+- [Copyright and permissions](COPYRIGHT.md): states the ownership and reuse policy. No open license is granted by this repository.
+- [Security policy](SECURITY.md): explains how to report potential vulnerabilities privately.
+- [`.gitignore`](.gitignore): excludes local files that may contain credentials, keys, and personal configuration.
+
+This repository remains public as a portfolio. Therefore, its contents can be viewed and forked by other GitHub users within the platform, under GitHub's Terms of Service. The copyright notice does not remove that platform permission or make the content private.
+
+### Datenschutz und Urheberrecht
+
+- [Urheberrecht und Nutzungsrechte](COPYRIGHT.md): legt die Rechteinhaberschaft und die Bedingungen der Wiederverwendung fest. Dieses Repository erteilt keine offene Lizenz.
+- [Sicherheitsrichtlinie](SECURITY.md): beschreibt die vertrauliche Meldung möglicher Sicherheitslücken.
+- [`.gitignore`](.gitignore): schließt lokale Dateien aus, die Zugangsdaten, Schlüssel oder persönliche Konfigurationen enthalten können.
+
+Dieses Repository bleibt als Portfolio öffentlich. Daher können andere GitHub-Nutzer die Inhalte gemäß den Nutzungsbedingungen der Plattform ansehen und innerhalb von GitHub forken. Der Urheberrechtshinweis hebt diese Plattformberechtigung nicht auf und macht die Inhalte nicht privat.
